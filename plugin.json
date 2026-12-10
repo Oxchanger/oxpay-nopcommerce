@@ -1,0 +1,11 @@
+{
+  "Group": "Payment methods",
+  "FriendlyName": "OxPay Crypto Checkout",
+  "SystemName": "Payments.OxPay",
+  "Version": "1.0.0",
+  "SupportedVersions": [ "4.70", "4.80" ],
+  "Author": "OxWallet / OxLabs",
+  "DisplayOrder": 1,
+  "FileName": "Nop.Plugin.Payments.OxPay.dll",
+  "Description": "Accept multi-chain cryptocurrency payments in nopCommerce via OxPay by OxWallet / OxLabs (https://oxwallet.app/oxpay)."
+}
